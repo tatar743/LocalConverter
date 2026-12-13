@@ -28,3 +28,4 @@ C:\Users\userdev\Desktop\Project\C#\LocalConverter\obj\Debug\net10.0\LocalConver
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\obj\Debug\net10.0\ref\LocalConverter.dll
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\bin\Debug\net10.0\LocalConverter.staticwebassets.runtime.json
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\obj\Debug\net10.0\compressed\3hmzr2rh93-{0}-ehv8a1gph6-ehv8a1gph6.gz
+C:\Users\userdev\Desktop\Project\C#\LocalConverter\obj\Debug\net10.0\LocalConverter.sourcelink.json

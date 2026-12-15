@@ -45,6 +45,20 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
+          "dependencies": {
+            "FreeSpire.Doc": {
+              "target": "Package",
+              "version": "[14.11.0, )"
+            },
+            "Xabe.FFmpeg": {
+              "target": "Package",
+              "version": "[6.1.1, )"
+            },
+            "Xabe.FFmpeg.Downloader": {
+              "target": "Package",
+              "version": "[6.1.1, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

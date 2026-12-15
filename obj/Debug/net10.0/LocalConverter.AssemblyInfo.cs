@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LocalConverter")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04cccc3ecfb781c737a61e2728cad5e609c0fb36")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7e199bc34adc8a6778c0ab6403ed6dc7b9941b08")]
 [assembly: System.Reflection.AssemblyProductAttribute("LocalConverter")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LocalConverter")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

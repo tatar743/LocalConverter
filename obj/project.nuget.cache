@@ -1,8 +1,18 @@
 {
   "version": 2,
-  "dgSpecHash": "X+Tlo4gtQNM=",
+  "dgSpecHash": "Gf28Qs0B/sg=",
   "success": true,
   "projectFilePath": "C:\\Users\\userdev\\Desktop\\Project\\C#\\LocalConverter\\LocalConverter.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\userdev\\.nuget\\packages\\freespire.doc\\14.11.0\\freespire.doc.14.11.0.nupkg.sha512",
+    "C:\\Users\\userdev\\.nuget\\packages\\harfbuzzsharp\\8.3.0.1\\harfbuzzsharp.8.3.0.1.nupkg.sha512",
+    "C:\\Users\\userdev\\.nuget\\packages\\harfbuzzsharp.nativeassets.macos\\8.3.0.1\\harfbuzzsharp.nativeassets.macos.8.3.0.1.nupkg.sha512",
+    "C:\\Users\\userdev\\.nuget\\packages\\harfbuzzsharp.nativeassets.win32\\8.3.0.1\\harfbuzzsharp.nativeassets.win32.8.3.0.1.nupkg.sha512",
+    "C:\\Users\\userdev\\.nuget\\packages\\skiasharp\\3.116.1\\skiasharp.3.116.1.nupkg.sha512",
+    "C:\\Users\\userdev\\.nuget\\packages\\skiasharp.nativeassets.macos\\3.116.1\\skiasharp.nativeassets.macos.3.116.1.nupkg.sha512",
+    "C:\\Users\\userdev\\.nuget\\packages\\skiasharp.nativeassets.win32\\3.116.1\\skiasharp.nativeassets.win32.3.116.1.nupkg.sha512",
+    "C:\\Users\\userdev\\.nuget\\packages\\xabe.ffmpeg\\6.1.1\\xabe.ffmpeg.6.1.1.nupkg.sha512",
+    "C:\\Users\\userdev\\.nuget\\packages\\xabe.ffmpeg.downloader\\6.1.1\\xabe.ffmpeg.downloader.6.1.1.nupkg.sha512"
+  ],
   "logs": []
 }

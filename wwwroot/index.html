@@ -4,10 +4,11 @@
 </head>
 
 <body>
-	<form action="/upload" method="POST">
+	<center>
+	<form action="/upload" method="POST" enctype="multipart/form-data">
 	
 		<label for="givefile">Файл</label>
-		<input type="file" id ="givefile" name="givefile">
+		<input type="file" id ="givefile" name="file" required>
 	
 		
 		<br>
@@ -15,12 +16,12 @@
 	
 		
 		<label for="FileChoiceFrom">Из</label>
-		<select id = "FileChoiceFrom" name="filechoicefrom">
-			<option value="mp3"> .mp3 </option>
-			<option value="mp4"> .mp4 </option>
-			<option value="wav"> .wav </option>
-			<option value="png"> .png </option>
-			<option value="jpg"> .jpg </option>
+		<select id = "FileChoiceFrom" name="filefrom">
+			<option value=".mp3"> .mp3 </option>
+			<option value=".mp4"> .mp4 </option>
+			<option value=".wav"> .wav </option>
+			<option value=".png"> .png </option>
+			<option value=".jpg"> .jpg </option>
 		</select>
 	
 	
@@ -29,12 +30,12 @@
 	
 	
 		<label for="FileChoiceIn"> В </label>
-		<select id="FileChoiceIn" name="filechoicein">
-			<option value="mp3"> .mp3 </option>
-			<option value="mp4"> .mp4 </option>
-			<option value="wav"> .wav </option>
-			<option value="png"> .png </option>
-			<option value="jpg"> .jpg </option>
+		<select id="FileChoiceIn" name="filein">
+			<option value=".mp3"> .mp3 </option>
+			<option value=".mp4"> .mp4 </option>
+			<option value=".wav"> .wav </option>
+			<option value=".png"> .png </option>
+			<option value=".jpg"> .jpg </option>
 		</select>
 	
 		
@@ -42,7 +43,8 @@
 		<br>
 	
 		
-		<button>Send</button>
+		<button> Отправить </button>
 	
 	</form>
+	</center>
 </body>

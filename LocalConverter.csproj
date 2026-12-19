@@ -8,6 +8,7 @@
 
   <ItemGroup>
     <PackageReference Include="FreeSpire.Doc" Version="14.11.0" />
+    <PackageReference Include="Spire.PDF" Version="12.12.12" />
     <PackageReference Include="Xabe.FFmpeg" Version="6.1.1" />
     <PackageReference Include="Xabe.FFmpeg.Downloader" Version="6.1.1" />
   </ItemGroup>

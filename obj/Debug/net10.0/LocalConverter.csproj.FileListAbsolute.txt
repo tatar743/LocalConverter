@@ -31,8 +31,6 @@ C:\Users\userdev\Desktop\Project\C#\LocalConverter\obj\Debug\net10.0\LocalConver
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\obj\Debug\net10.0\LocalConverter.csproj.AssemblyReference.cache
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\bin\Debug\net10.0\Xabe.FFmpeg.dll
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\bin\Debug\net10.0\Xabe.FFmpeg.Downloader.dll
-C:\Users\userdev\Desktop\Project\C#\LocalConverter\obj\Debug\net10.0\compressed\5x53vcbrve-{0}-jgz7cviqq1-jgz7cviqq1.gz
-C:\Users\userdev\Desktop\Project\C#\LocalConverter\obj\Debug\net10.0\compressed\3hmzr2rh93-{0}-pxv18au75w-pxv18au75w.gz
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\obj\Debug\net10.0\LocalCon.D32931F7.Up2Date
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\bin\Debug\net10.0\version.json
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\bin\Debug\net10.0\Spire.Doc.dll
@@ -46,3 +44,6 @@ C:\Users\userdev\Desktop\Project\C#\LocalConverter\bin\Debug\net10.0\runtimes\os
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\bin\Debug\net10.0\runtimes\win-arm64\native\libSkiaSharp.dll
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\bin\Debug\net10.0\runtimes\win-x64\native\libSkiaSharp.dll
 C:\Users\userdev\Desktop\Project\C#\LocalConverter\bin\Debug\net10.0\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\userdev\Desktop\Project\C#\LocalConverter\bin\Debug\net10.0\Spire.Pdf.dll
+C:\Users\userdev\Desktop\Project\C#\LocalConverter\obj\Debug\net10.0\compressed\3hmzr2rh93-{0}-u4wi8t6wh2-u4wi8t6wh2.gz
+C:\Users\userdev\Desktop\Project\C#\LocalConverter\obj\Debug\net10.0\compressed\5x53vcbrve-{0}-kh6ac70vvt-kh6ac70vvt.gz

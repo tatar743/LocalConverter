@@ -50,6 +50,10 @@
               "target": "Package",
               "version": "[14.11.0, )"
             },
+            "Spire.PDF": {
+              "target": "Package",
+              "version": "[12.12.12, )"
+            },
             "Xabe.FFmpeg": {
               "target": "Package",
               "version": "[6.1.1, )"

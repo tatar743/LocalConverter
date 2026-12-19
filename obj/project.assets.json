@@ -127,6 +127,23 @@
           }
         }
       },
+      "Spire.PDF/12.12.12": {
+        "type": "package",
+        "dependencies": {
+          "HarfBuzzSharp": "8.3.0.1",
+          "SkiaSharp": "3.116.1"
+        },
+        "compile": {
+          "lib/net10.0/Spire.Pdf.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Spire.Pdf.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Xabe.FFmpeg/6.1.1": {
         "type": "package",
         "compile": {
@@ -366,6 +383,28 @@
         "skiasharp.nativeassets.win32.nuspec"
       ]
     },
+    "Spire.PDF/12.12.12": {
+      "sha512": "kdolTc1C/xEtWYNkILxveuTM+vCiCswJ09oJUJUtAoNwKbXROYnrWci3R/YIJwauzynMvFC6ehTQafOMwRwmZw==",
+      "type": "package",
+      "path": "spire.pdf/12.12.12",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net10.0/Spire.Pdf.dll",
+        "lib/net10.0/Spire.Pdf.xml",
+        "lib/net40/Spire.Pdf.dll",
+        "lib/net40/Spire.Pdf.xml",
+        "lib/net48/Spire.Pdf.dll",
+        "lib/net48/Spire.Pdf.xml",
+        "lib/net6.0/Spire.Pdf.dll",
+        "lib/net6.0/Spire.Pdf.xml",
+        "lib/net9.0/Spire.Pdf.dll",
+        "lib/net9.0/Spire.Pdf.xml",
+        "license.txt",
+        "spire.pdf.12.12.12.nupkg.sha512",
+        "spire.pdf.nuspec"
+      ]
+    },
     "Xabe.FFmpeg/6.1.1": {
       "sha512": "k3TtUpcoLdzlrc4c8n8RBS8iNFBujMY2YdLVwwKxLoNVEUs3roV5YqPGEqq4KPqPMKXvp6Gq1Zvg3L/wmQvGmQ==",
       "type": "package",
@@ -398,6 +437,7 @@
   "projectFileDependencyGroups": {
     "net10.0": [
       "FreeSpire.Doc >= 14.11.0",
+      "Spire.Pdf >= 12.12.12",
       "Xabe.FFmpeg >= 6.1.1",
       "Xabe.FFmpeg.Downloader >= 6.1.1"
     ]
@@ -450,6 +490,10 @@
           "FreeSpire.Doc": {
             "target": "Package",
             "version": "[14.11.0, )"
+          },
+          "Spire.Pdf": {
+            "target": "Package",
+            "version": "[12.12.12, )"
           },
           "Xabe.FFmpeg": {
             "target": "Package",

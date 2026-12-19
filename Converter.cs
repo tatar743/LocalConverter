@@ -1,29 +1,48 @@
 using Xabe.FFmpeg;
 using Xabe.FFmpeg.Downloader;
-using Spire.Doc;
-using Spire.Doc.Documents;
 using System.IO;
-
-
+using Spire.Doc;
+using Spire.Pdf;
 using System.Threading.Tasks;
 
 namespace Converter;
 
 public static class Converter{
 	
+	
 	public static async Task ConvertsAsync(string filefrom, string filein){
 		
-		await FFmpegDownloader.GetLatestVersion(FFmpegVersion.Official); //загрузка если еще нету в проекте
+		string extension = Path.GetExtension(filein);
 		
-		Console.WriteLine(filefrom);
-		Console.WriteLine(filein);
+		if (extension == ".pdf"){
+			using (Document doc = new()){
+				
+				doc.LoadFromFile(filefrom);
+				doc.SaveToFile(filein, Spire.Doc.FileFormat.PDF);
+			}
+		}
+		else if (extension == ".docx"){
+			using (PdfDocument pdfdoc = new()){
+				
+				pdfdoc.LoadFromFile(filefrom);
+				pdfdoc.SaveToFile(filein, Spire.Pdf.FileFormat.DOCX);
+			}
+		}
 		
-		FFmpeg.SetExecutablesPath(Directory.GetCurrentDirectory());
+		else{
+			//await FFmpegDownloader.GetLatestVersion(FFmpegVersion.Official); //загрузка если еще нету в проекте
 		
-		var fileConv = await FFmpeg.Conversions.FromSnippet.Convert(filefrom, filein); // данные из чего во что
-		await fileConv.SetOverwriteOutput(true).Start(); // ванючка конвертейшен
+			FFmpeg.SetExecutablesPath(Directory.GetCurrentDirectory());
 		
+			var fileConv = await FFmpeg.Conversions.FromSnippet.Convert(filefrom, filein); // данные из чего во что
+			await fileConv.SetOverwriteOutput(true).Start(); // ванючка конвертейшен
+			}
+			
+		if (filefrom != filein){
+			File.Delete(filefrom);
+		}
 		// если ссесия человека закончилась то удалять файл
-		File.Delete(filefrom);
 	}
 }
+
+//сделать сессию на устройство и если прошло 20 минут то ссесия умирает и создаеться новая при октрытие главной страницы

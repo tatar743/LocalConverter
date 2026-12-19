@@ -38,6 +38,8 @@ public class UploadController : Controller{
 	
 	
 	[HttpPost]
+	[RequestSizeLimit(524_288_000)]
+	[RequestFormLimits(MultipartBodyLengthLimit = 524_288_000)]
 	public async Task<IActionResult> ProcessFiles([FromForm] IFormFile file, [FromForm] string filefrom, [FromForm] string filein){
 		
 		filepath = @$"C:\Users\userdev\Desktop\Project\C#\LocalConverter\Loaded\{file.FileName}";
@@ -50,16 +52,18 @@ public class UploadController : Controller{
 		filepathendtype = Path.ChangeExtension(filepath, filein);
 		filename = @$"{Path.GetFileName(filepathendtype)}";
 		
+
 		await Converter.Converter.ConvertsAsync(filepath, filepathendtype);
 		
 		return Redirect("/upload");
 	}
 	
 	[HttpGet("[action]")]
-	public async Task<IActionResult> File(){
+	public IActionResult File(){
 		
-		Console.WriteLine(filepathendtype);
+		Console.WriteLine(filepath);
 		Console.WriteLine(filename);
+		
 		return PhysicalFile(filepathendtype, "application/octet-stream", filename);
 	}
 }
